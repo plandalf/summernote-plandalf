@@ -1,0 +1,37 @@
+{
+  "name": "summernote-plandalf",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Plandalf",
+  "license": "MIT",
+  "description": "Buy buttons, inline Checkouts and Deadline timers for Summernote",
+  "repository": "github:plandalf/summernote-plandalf",
+  "keywords": [
+    "summernote",
+    "jquery",
+    "plugin",
+    "plandalf"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./server": "./server.js",
+    "./settings": "./shop.mjs"
+  },
+  "files": [
+    "index.js",
+    "server.js",
+    "shared.js",
+    "shop.mjs",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "bash check.sh"
+  },
+  "peerDependencies": {
+    "summernote": "^0.9.1"
+  },
+  "dependencies": {
+    "parse5": "^7.3.0"
+  }
+}
